@@ -31,6 +31,7 @@ Utilicé el código que implementaba los waypoints ya que al generar los puntos 
 
 ### Trayectoria
 
+
 ### Referencia 
 ![WhatsApp Image 2023-05-17 at 11 11 47](https://github.com/DanaRiva/Evaluacion-7.1-Trayectorias-de-lazo-abierto/assets/100874942/39886c45-ab80-40ba-a3ed-79195cc0dd00)
 
