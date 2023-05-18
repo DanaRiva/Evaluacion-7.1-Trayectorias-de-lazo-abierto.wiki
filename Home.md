@@ -23,7 +23,7 @@ Representa la cantidad de tiempo total que se tiene para cada uno de los movimie
 El tiempo para obtener la trayectoria deseada, los valores dentro de los vectores "v" y "w" y finalmente el tamaño del grid de fondo, esto para que se pudiera observar de manera correcta toda la trayectoria
 
 
-##Resultados
+## Resultados
 ![dana](https://github.com/DanaRiva/Evaluacion-7.1-Trayectorias-de-lazo-abierto/assets/100874942/649241d1-2eec-451a-b655-e58e1d7a5702)
 
 
