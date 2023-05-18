@@ -30,6 +30,7 @@ Utilicé el código que implementaba los waypoints ya que al generar los puntos 
 ## Resultados y foto de referencia 
 
 ### Trayectoria
+![face](https://github.com/DanaRiva/Evaluacion-7.1-Trayectorias-de-lazo-abierto/assets/100874942/70eca791-0bae-4350-a6c3-ae40b2dbbf59)
 
 
 ### Referencia 
